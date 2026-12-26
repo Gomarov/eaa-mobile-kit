@@ -1,5 +1,7 @@
 # EAA mobile kit
 
+[![CI](https://github.com/Gomarov/eaa-mobile-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/Gomarov/eaa-mobile-kit/actions/workflows/ci.yml)
+
 A practical checklist and templates for testing **iOS and Android apps** against EN 301 549, the European standard behind most accessibility work for the European Accessibility Act (EAA).
 
 Most guides are written for websites. This kit answers one question: what do I do with a phone in my hand?
